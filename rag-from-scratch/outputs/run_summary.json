@@ -1,0 +1,40 @@
+{
+  "excerpt": "Human Nutrition 2020, book pages 240-259 (20 pages)",
+  "clean_words": 2944,
+  "sentences": 174,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "llm": "Qwen/Qwen2.5-0.5B-Instruct",
+  "device": "cpu",
+  "best_config": "Section (subheadings)",
+  "best_hit@1": 0.7333333333333333,
+  "best_hit@3": 0.9333333333333333,
+  "best_hit@5": 1.0,
+  "best_mrr": 0.8444444444444444,
+  "answers": [
+    {
+      "mode": "Without retrieval",
+      "Key-term recall": 0.339,
+      "Correct (all key terms)": 0.233,
+      "Semantic similarity": 0.7,
+      "Faithfulness (support rate)": 0.689,
+      "Abstained": 0
+    },
+    {
+      "mode": "With RAG (k=3)",
+      "Key-term recall": 0.783,
+      "Correct (all key terms)": 0.733,
+      "Semantic similarity": 0.755,
+      "Faithfulness (support rate)": 0.891,
+      "Abstained": 0
+    },
+    {
+      "mode": "With RAG, sentence chunks (k=3)",
+      "Key-term recall": 0.728,
+      "Correct (all key terms)": 0.633,
+      "Semantic similarity": 0.751,
+      "Faithfulness (support rate)": 0.82,
+      "Abstained": 0
+    }
+  ],
+  "run_minutes": 2.8
+}
