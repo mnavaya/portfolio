@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Trained model weights / checkpoints (large)
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+artifacts/
+artifacts_*/
+checkpoints/
+
+# Downloaded datasets
+data/
+*.zip
+# ...except the small bundled bill set used by Bill Briefs
+!bill-briefs-distilbart/data/
+!bill-briefs-distilbart/data/bills.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
