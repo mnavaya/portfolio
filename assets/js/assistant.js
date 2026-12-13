@@ -4,13 +4,12 @@
   if (!KB) return;
 
   var BLOCK_WORDS = [
-    "visa", "visas", "h1b", "opt", "cpt", "ead", "citizen", "citizens", "citizenship",
-    "salary", "salaries", "wage", "wages", "paycheck", "compensation", "sponsor",
-    "sponsors", "sponsorship", "sponsored", "immigration", "immigrant", "pay"
+    "cpt", "ead", "citizen", "citizens", "citizenship",
+    "salary", "salaries", "wage", "wages", "paycheck", "compensation",
+    "immigration", "immigrant", "pay"
   ];
   var BLOCK_PHRASES = [
-    "green card", "work authorization", "work authorisation", "authorized to work",
-    "authorised to work", "work permit", "pay range", "how much do you make",
+    "green card", "pay range", "how much do you make",
     "how much does morgan make", "how much do you earn", "expected salary"
   ];
 
