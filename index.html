@@ -1,111 +1,643 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Morgan Navaya | Data Analyst</title>
-    <style>
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            margin: 0;
-            padding: 40px;
-            background-color: #f8f9fa;
-            color: #333;
-            line-height: 1.6;
-        }
-        .container {
-            max-width: 900px;
-            margin: 0 auto;
-            background: white;
-            padding: 50px;
-            border-radius: 12px;
-            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
-        }
-        h1 {
-            font-size: 2.8em;
-            margin-bottom: 10px;
-            color: #1a1a1a;
-        }
-        h2 {
-            color: #0056b3;
-            border-bottom: 2px solid #0056b3;
-            padding-bottom: 8px;
-            margin-top: 40px;
-        }
-        .tagline {
-            font-size: 1.3em;
-            color: #555;
-            margin-bottom: 30px;
-        }
-        ul {
-            list-style-type: none;
-            padding: 0;
-        }
-        li {
-            margin: 12px 0;
-            font-size: 1.1em;
-        }
-        a {
-            color: #0056b3;
-            text-decoration: none;
-        }
-        a:hover {
-            text-decoration: underline;
-        }
-        .project {
-            background: #f8f9fa;
-            padding: 20px;
-            border-radius: 8px;
-            margin: 25px 0;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Morgan Navaya | Data Analyst</title>
+  <meta name="description" content="Morgan Navaya is a data analyst and M.S. Analytics student at Saint Louis University. Dashboards, predictive models, and applied AI for healthcare, supply chain, and nonprofit impact.">
+  <meta name="theme-color" content="#141210">
+  <meta property="og:title" content="Morgan Navaya | Data Analyst">
+  <meta property="og:description" content="Analytics and applied AI projects with measurable results. Based in St. Louis, Missouri.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mnavaya.github.io/portfolio/">
+  <link rel="canonical" href="https://mnavaya.github.io/portfolio/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,640&amp;family=Outfit:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css">
 </head>
 <body>
-    <div class="container">
+  <a class="skip" href="#top">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="#top">Morgan Navaya</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#learning">Learning</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a class="nav-cta" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <div class="wrap">
+        <p class="eyebrow">M.S. Analytics · Saint Louis University · GPA 4.0</p>
         <h1>Morgan Navaya</h1>
-        <p class="tagline">Data Analyst | Business Intelligence | Python, SQL, Power BI</p>
-
-        <h2>About Me</h2>
-        <p>Data Analyst passionate about transforming data into actionable business insights. Recently completed a comprehensive customer churn and revenue analysis for a B2B SaaS company, scoring <strong>114/120 + 10 bonus points</strong> and recognized as one of the most polished submissions in the class.</p>
-
-        <h2>Education</h2>
-        <ul>
-            <li><strong>M.S. Analytics</strong> — [Saint Louis University, Expected 2027</li>
-            <li><strong>B.S. Accountancy</strong> — University Of Zimbabwe, 2015</li>
+        <p class="role">Data Analyst · Analytics and applied AI</p>
+        <ul class="promise">
+          <li>I name the decision before I pick a method.</li>
+          <li>I reconcile the numbers before I model them.</li>
+          <li>I report the result, the limit, and the next step.</li>
         </ul>
+        <p class="lede">I am an analytics professional with more than eight years in monitoring and evaluation, ERP systems, and data-driven program management. I am completing an M.S. in Analytics at Saint Louis University and building predictive models, dashboards, and AI-assisted tools that help organizations act on insight. I am based in St. Louis, Missouri.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#projects">See my projects</a>
+          <a class="btn" href="https://www.linkedin.com/in/morgan-navaya" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="https://github.com/mnavaya" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="mailto:morgan.navaya@slu.edu">Email</a>
+        </div>
+        <div class="fact-row">
+          <article><strong>8+ years</strong><span>Monitoring, evaluation, and ERP</span></article>
+          <article><strong>GPA 4.0</strong><span>M.S. Analytics, Saint Louis University</span></article>
+          <article><strong>St. Louis</strong><span>Based in Missouri</span></article>
+        </div>
+      </div>
+    </div>
 
-        <h2>Featured Project</h2>
-        <div class="project">
-            <h3>TechStream Analytics: Customer Churn & Revenue Analysis</h3>
-            <p><strong>Score:</strong> A+</p>
-            <p>End-to-end analysis including EDA, bootstrap inference, Random Forest churn prediction, Linear Regression revenue forecasting, and K-means customer segmentation.</p>
-            <ul>
-                <li>Random Forest model with ~32% recall on churners</li>
-                <li>Linear Regression with R² = 0.898 and RMSE = $1,521</li>
-                <li>Identified 4 customer segments with clear risk/value profiles</li>
-                <li>Delivered 4 prioritized recommendations with quantified business impact</li>
-            </ul>
-            <p>
-                <a href="https://github.com/mnavaya/TechStream-Churn-Revenue-Analysis" target="_blank">→ View Full Project on GitHub</a><br>
-                <a href="https://nbviewer.org/github/mnavaya/customer-churn-revenue-analysis/blob/main/TechStream_Churn_Revenue_Analysis.ipynb" target="_blank">→ View Interactive Notebook</a>
-            </p>
+    <div class="results" aria-label="Selected results">
+      <div class="wrap">
+        <div class="results-grid">
+          <a href="#pneumonia"><strong>86.22%</strong><span class="what">ResNet-18 accuracy, versus 81.89% for a plain CNN</span><span class="from">Pneumonia detection</span></a>
+          <a href="#chicago"><strong>29%</strong><span class="what">less daily error than a naive ride-hail rule</span><span class="from">Chicago forecasting</span></a>
+          <a href="#techstream"><strong>6×</strong><span class="what">higher churn on monthly contracts than multi-year</span><span class="from">TechStream</span></a>
+          <a href="#youth"><strong>10,000+</strong><span class="what">youth beneficiaries in a loan-fund analytics program</span><span class="from">Youth M&amp;E</span></a>
+        </div>
+      </div>
+    </div>
+
+    <section id="how" aria-labelledby="how-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="how-title">How I work</h2>
+          <p>The same four steps, whether the output is a donor dashboard or a neural net.</p>
+        </div>
+        <ol class="steps">
+          <li class="step"><span class="n">1</span><h3>Name the decision</h3><p>Staffing, retention, stockouts, or a donor question. The decision comes before the model.</p></li>
+          <li class="step"><span class="n">2</span><h3>Clean and reconcile</h3><p>Validate records, define the metric, and fix the data before a chart or a forecast.</p></li>
+          <li class="step"><span class="n">3</span><h3>Use a fitting method</h3><p>A dashboard, a regression, or a neural net. The simplest method that answers the question.</p></li>
+          <li class="step"><span class="n">4</span><h3>Hand over the trade-off</h3><p>State the result, the limitation, and the next action in plain language.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <div class="section-head"><h2 id="about-title">About</h2></div>
+        <div class="about-grid">
+          <div class="about-copy">
+            <p>I am a master’s student in Analytics at Saint Louis University with a foundation in accounting and more than eight years of experience turning data into decisions across nonprofit, finance, and operations settings.</p>
+            <p>At Alliance Development Africa Trust I managed analytics and reporting for a revolving loan fund exceeding $150,000 that supported 10,000+ youth beneficiaries. I built dashboards tracking KPIs, gender and age trends, and impact metrics that showed 60%+ of trained beneficiaries operating sustainable businesses. Earlier I configured ERP systems (Sage Pastel and QuickBooks) for multiple organizations, improving reporting efficiency by 80%+.</p>
+            <p>Today I combine that domain experience with Python, SQL, Power BI, and local LLMs. I am especially interested in healthcare analytics, supply-chain risk, nonprofit impact measurement, and other work where data improves a real-world outcome.</p>
+          </div>
+          <dl class="facts">
+            <div><dt>Experience</dt><dd>8+ years in monitoring and evaluation, ERP, and program management, including analytics at Alliance Development Africa Trust.</dd></div>
+            <div><dt>Sectors</dt><dd>Nonprofit, finance, and operations, with project work in healthcare and supply chain.</dd></div>
+            <div><dt>Core tools</dt><dd>Python, SQL, Power BI, Excel, local LLMs</dd></div>
+            <div><dt>Based in</dt><dd>St. Louis, Missouri</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="projects-title">Selected projects</h2>
+          <p>Each card leads with a result, then the method, the metrics, and what I did.</p>
+        </div>
+        <div class="filters" role="toolbar" aria-label="Filter projects by area">
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="healthcare" aria-pressed="false">Healthcare</button>
+          <button type="button" data-filter="customers" aria-pressed="false">Customers</button>
+          <button type="button" data-filter="supply" aria-pressed="false">Supply chain</button>
+          <button type="button" data-filter="esg" aria-pressed="false">ESG</button>
+          <button type="button" data-filter="nonprofit" aria-pressed="false">Nonprofit</button>
+          <button type="button" data-filter="deep-learning" aria-pressed="false">Deep learning</button>
+        </div>
+        <p id="filter-status" class="sr" aria-live="polite">Showing all projects.</p>
+
+        <div class="project-group">
+          <h3 class="group-label">Analytics and operations</h3>
+          <p class="group-intro">Dashboards, models, and reporting from program work and analytics projects.</p>
+          <div class="project-list">
+
+            <article class="project" id="ed-visits" data-areas="healthcare">
+              <div class="project-top"><h4>Emergency Department Visit Patterns</h4><span class="area-tag">Healthcare</span></div>
+              <p class="hook">Friday at 3 p.m. is the peak, and adults 65+ drive the afternoon surge.</p>
+              <p class="summary">An interactive Power BI dashboard of 382 Synthea ED encounters (2019–2021) by hour, day, season, and age group, built for hospital staffing and resource planning. Average daily visits were 1.19. Friday afternoons hold the highest sustained volume of the week.</p>
+              <p class="flow-label">How it works</p>
+              <ol class="flow">
+                <li><b>Shape the visits</b>Hour, day, season, and age group</li>
+                <li><b>Measure demand</b>DAX KPIs and a seasonal trend</li>
+                <li><b>See the pattern</b>Day-by-hour heatmap and hourly bars</li>
+                <li><b>Plan staffing</b>Friday 3 p.m., adults 65+</li>
+              </ol>
+              <ul class="metrics"><li>382 encounters</li><li>Busiest day: Friday</li><li>Peak hour: 3 p.m.</li></ul>
+              <p class="tools"><b>Tools:</b> Power BI, DAX, healthcare analytics, KPI design, heatmap</p>
+              <details>
+                <summary>What I did</summary>
+                <ul>
+                  <li>Built DAX measures for encounter hour, day of week, season, and age-group categories.</li>
+                  <li>Designed KPI cards, a seasonal trend, an interactive day-by-hour heatmap, and stacked hourly bars with Year and Season filters.</li>
+                  <li>Delivered operational findings for ED directors, hospital operations, and workforce planning.</li>
+                </ul>
+              </details>
+            </article>
+
+            <article class="project" id="techstream" data-areas="customers">
+              <div class="project-top"><h4>TechStream Customer Analytics</h4><span class="area-tag">Customers</span></div>
+              <p class="hook">Monthly contracts churned six times more than multi-year ones.</p>
+              <p class="summary">End-to-end analysis of a B2B SaaS customer dataset (1,000 records) covering churn, revenue drivers, and segments. A random forest focused on recall of churners reached about 32%, with cross-validation and feature importance. A linear regression for revenue had R² = 0.898 and RMSE of $1,521. K-means surfaced four segments: At-Risk, Loyalists, High-Value Enterprises, and Growing Small.</p>
+              <p class="flow-label">How it works</p>
+              <ol class="flow">
+                <li><b>Profile churn</b>Contract, usage, tenure, satisfaction</li>
+                <li><b>Predict who leaves</b>Random forest, recall-focused</li>
+                <li><b>Explain revenue</b>Linear regression in dollars</li>
+                <li><b>Segment</b>Four groups for action</li>
+              </ol>
+              <ul class="metrics"><li>6× churn, monthly vs multi-year</li><li>R² 0.898</li><li>RMSE $1,521</li></ul>
+              <p class="tools"><b>Tools:</b> Python, random forest, linear regression, K-means, bootstrap, Altair</p>
+              <details>
+                <summary>What I did</summary>
+                <ul>
+                  <li>Analyzed churn patterns linked to contract type, usage, tenure, and satisfaction. Monthly contracts churned 6× more than multi-year contracts.</li>
+                  <li>Built a random forest focused on recall of churners (about 32%) with cross-validation and feature importance.</li>
+                  <li>Developed a linear regression revenue model (R² = 0.898, RMSE $1,521) with dollar-interpretable coefficients.</li>
+                  <li>Applied K-means to surface At-Risk, Loyalists, High-Value Enterprises, and Growing Small.</li>
+                  <li>Translated findings into prioritized recommendations with estimated business impact.</li>
+                </ul>
+              </details>
+              <div class="links">
+                <a href="https://github.com/mnavaya/customer-churn-revenue-analysis" target="_blank" rel="noopener">View code</a>
+                <a href="https://nbviewer.org/github/mnavaya/customer-churn-revenue-analysis/blob/main/TechStream_Churn_Revenue_Analysis.ipynb" target="_blank" rel="noopener">Interactive notebook</a>
+              </div>
+            </article>
+
+            <article class="project" id="supply-chain" data-areas="supply">
+              <div class="project-top"><h4>Supply Chain Risk Intelligence</h4><span class="area-tag">Supply chain</span></div>
+              <p class="hook">A fully local forecast and stockout-risk pipeline, with a report a team can read.</p>
+              <p class="summary">A local LLM-supported system for inventory forecasting and stockout risk in healthcare testing operations. Demand is forecast with Holt-Winters. Safety stock, reorder points, ABC classes, and a risk score surface the SKUs that need action. The pipeline runs from a CLI or Streamlit, with an optional local-LLM Inventory Health and Risk Report and a rule-based inventory copilot.</p>
+              <p class="flow-label">How it works</p>
+              <ol class="flow">
+                <li><b>Clean the weeks</b>Inventory, consumption, lead time, fill rate</li>
+                <li><b>Forecast demand</b>Holt-Winters, safety stock, reorder point</li>
+                <li><b>Rank the risk</b>ABC class and stockout score</li>
+                <li><b>Explain it locally</b>CLI, Streamlit, optional LLM report</li>
+              </ol>
+              <ul class="metrics"><li>Local CLI and Streamlit</li><li>Holt-Winters forecast</li><li>ABC stockout scores</li></ul>
+              <p class="tools"><b>Tools:</b> Python, Holt-Winters, Streamlit, Ollama, risk scoring, ABC analysis</p>
+              <details>
+                <summary>What I did</summary>
+                <ul>
+                  <li>Built data cleaning and feature pipelines for weekly inventory, consumption, lead times, and vendor fill rates.</li>
+                  <li>Implemented demand forecasting with Holt-Winters, plus safety stock and reorder-point calculations.</li>
+                  <li>ABC-classified SKUs and scored stockout risk to surface high-priority items.</li>
+                  <li>Created a rule-based inventory copilot and optional local-LLM report generation.</li>
+                </ul>
+              </details>
+              <div class="links">
+                <a href="https://github.com/mnavaya/supplychain-risk-intelligence" target="_blank" rel="noopener">View code</a>
+              </div>
+            </article>
+
+            <article class="project" id="esg" data-areas="esg">
+              <div class="project-top"><h4>ESG Reporting Benchmarking — Chinese Companies</h4><span class="area-tag">ESG</span></div>
+              <p class="hook">Five companies’ ESG reports, read against GRI and SASB, with the gaps named.</p>
+              <p class="summary">A team project evaluating ESG reporting quality for Alibaba Group, Tencent, China Mobile, ICBC, and BYD against the GRI and SASB frameworks. The deliverable was a structured benchmarking presentation on disclosure strengths, materiality gaps, and practical recommendations.</p>
+              <p class="flow-label">How it works</p>
+              <ol class="flow">
+                <li><b>Read five firms</b>Environment, social, and governance</li>
+                <li><b>Map the standards</b>GRI and SASB coverage</li>
+                <li><b>Compare peers</b>Best-in-class disclosure patterns</li>
+                <li><b>Recommend</b>Clearer sustainability reporting</li>
+              </ol>
+              <ul class="metrics"><li>5 companies</li><li>GRI and SASB</li><li>Gaps and recommendations</li></ul>
+              <p class="tools"><b>Tools:</b> ESG analysis, GRI, SASB, benchmarking, research</p>
+              <details>
+                <summary>What I did</summary>
+                <ul>
+                  <li>Assessed environmental, social, and governance disclosures for five large Chinese firms.</li>
+                  <li>Mapped reported metrics against GRI and SASB standards to surface coverage gaps.</li>
+                  <li>Compared peer practices and highlighted best-in-class disclosure patterns.</li>
+                  <li>Synthesized findings into recommendations for stronger sustainability reporting.</li>
+                </ul>
+              </details>
+            </article>
+
+            <article class="project" id="ecommerce" data-areas="customers">
+              <div class="project-top"><h4>E-commerce Revenue Strategy with ML</h4><span class="area-tag">Customers</span></div>
+              <p class="hook">A richer model cut purchase-amount error in half, from $459 to $229.</p>
+              <p class="summary">End-to-end machine learning for TechGadget Online’s holiday revenue strategy on 600 customers, combining purchase prediction with segmentation. Cart additions were the highest-ROI lever at $54.77 per unit. K-means (K=3) split shoppers into Browsers, Researchers, and Power Buyers. The budget read: about 50–60% on the cart experience, 25–30% on session and content, and 10–15% on search.</p>
+              <p class="flow-label">How it works</p>
+              <ol class="flow">
+                <li><b>Start simple</b>A single-variable purchase model</li>
+                <li><b>Add the drivers</b>Multivariable regression</li>
+                <li><b>Price each lever</b>Cart, session, search</li>
+                <li><b>Split the shoppers</b>Three segments for the holiday</li>
+              </ol>
+              <ul class="metrics"><li>RMSE $229, down from $459</li><li>$54.77 per cart add</li><li>3 shopper segments</li></ul>
+              <p class="tools"><b>Tools:</b> Python, scikit-learn, linear regression, K-means, Altair</p>
+              <details>
+                <summary>What I did</summary>
+                <ul>
+                  <li>Moved from simple to multivariable regression and cut purchase-amount prediction error in half.</li>
+                  <li>Quantified feature ROI and recommended the cart, session, and search budget split above.</li>
+                  <li>Segmented customers into three groups for targeted holiday marketing.</li>
+                </ul>
+              </details>
+            </article>
+
+            <article class="project" id="emr" data-areas="healthcare">
+              <div class="project-top"><h4>Bluffhill Medical Centre EMR</h4><span class="area-tag">Healthcare</span></div>
+              <p class="hook">Clinic staff get cleaned charts and exports from a REST API, through a simple menu.</p>
+              <p class="summary">A Python EMR analytics system, and my M.S. Analytics capstone, that pulls patient data from a REST API, cleans the records, and delivers clinical dashboards. The app validates input, handles errors, and writes timestamped summaries, CSV exports, and charts of condition frequencies and demographics.</p>
+              <p class="flow-label">How it works</p>
+              <ol class="flow">
+                <li><b>Pull records</b>REST API</li>
+                <li><b>Clean them</b>Standardize patient fields</li>
+                <li><b>Chart the clinic</b>Conditions and demographics</li>
+                <li><b>Export</b>Filtered reports and CSV</li>
+              </ol>
+              <ul class="metrics"><li>REST API pipeline</li><li>Charts and CSV exports</li><li>Menu with validation</li></ul>
+              <p class="tools"><b>Tools:</b> Python, pandas, Matplotlib, REST API, healthcare</p>
+              <details>
+                <summary>What I did</summary>
+                <ul>
+                  <li>Automated retrieval, cleaning, and standardization of patient records from an API.</li>
+                  <li>Generated bar, pie, and histogram views of conditions and demographics for clinical staff.</li>
+                  <li>Shipped filtered reports and CSV exports through a menu-driven interface.</li>
+                </ul>
+              </details>
+            </article>
+
+            <article class="project" id="claims" data-areas="healthcare">
+              <div class="project-top"><h4>Healthcare Claims Denial LLM Agent</h4><span class="area-tag">Healthcare</span></div>
+              <p class="hook">A local agent that flags denial patterns and shows its work.</p>
+              <p class="summary">A group project building a local LLM-powered agent for healthcare claims denial analysis. The workflow retrieves and parses claims, flags denial patterns, checks consistency so a recommendation stays supported, and writes a narrative summary an analyst can review.</p>
+              <p class="flow-label">How it works</p>
+              <ol class="flow">
+                <li><b>Parse the claim</b>Structured fields from the file</li>
+                <li><b>Flag patterns</b>Where denials cluster</li>
+                <li><b>Check the claim</b>Validation before advice</li>
+                <li><b>Summarize</b>A note an analyst can audit</li>
+              </ol>
+              <ul class="metrics"><li>Local LLM agent</li><li>Denial-pattern flags</li><li>Validation before the summary</li></ul>
+              <p class="tools"><b>Tools:</b> Python, local LLM, agents, healthcare, validation</p>
+              <details>
+                <summary>What I did</summary>
+                <ul>
+                  <li>Designed agent steps for parsing claims data, flagging denial patterns, and producing structured summaries.</li>
+                  <li>Incorporated validation and consistency checks to reduce unsupported recommendations.</li>
+                  <li>Focused on explainability so analysts can trust and act on the outputs.</li>
+                </ul>
+              </details>
+            </article>
+
+            <article class="project" id="youth" data-areas="nonprofit">
+              <div class="project-top"><h4>Youth Economic Empowerment M&amp;E Dashboards</h4><span class="area-tag">Nonprofit</span></div>
+              <p class="hook">60%+ of trained youth were running a sustainable business, across a loan fund exceeding $150,000.</p>
+              <p class="summary">Monitoring, evaluation, and reporting for multi-year economic empowerment programs supporting more than 10,000 youth beneficiaries. Dashboards tracked KPIs, gender and age trends, and impact, with validated records for monthly reporting and donor compliance.</p>
+              <p class="flow-label">How it works</p>
+              <ol class="flow">
+                <li><b>Collect</b>Program and financial records</li>
+                <li><b>Track</b>KPIs, gender, and age</li>
+                <li><b>Validate</b>Records before the monthly report</li>
+                <li><b>Report</b>Impact for donors and decisions</li>
+              </ol>
+              <ul class="metrics"><li>10,000+ youth</li><li>Loan fund exceeding $150,000</li><li>60%+ sustainable businesses</li></ul>
+              <p class="tools"><b>Tools:</b> LogAlto, KPI tracking, dashboard design, donor reporting, data quality</p>
+              <details>
+                <summary>What I did</summary>
+                <ul>
+                  <li>Analyzed program and financial data to support strategic decisions.</li>
+                  <li>Built visual reports highlighting KPIs, gender and age trends, and impact metrics.</li>
+                  <li>Maintained validated records so monthly reporting and donor compliance stayed accurate.</li>
+                </ul>
+              </details>
+            </article>
+
+          </div>
         </div>
 
-        <h2>Technical Skills</h2>
-        <ul>
-            <li><strong>Programming:</strong> Python (Pandas, scikit-learn, Altair), SQL</li>
-            <li><strong>Machine Learning:</strong> Random Forest, Linear Regression, K-means Clustering</li>
-            <li><strong>Visualization:</strong> Altair, Power BI</li>
-            <li><strong>Statistics:</strong> Bootstrap Inference, Hypothesis Testing</li>
-            <li><strong>Tools:</strong> Git, GitHub, Excel</li>
-        </ul>
+        <div class="project-group">
+          <h3 class="group-label">Applied deep learning</h3>
+          <p class="group-intro">Six studies in <a href="https://github.com/mnavaya/portfolio" target="_blank" rel="noopener">github.com/mnavaya/portfolio</a>. Each card links to its folder. Profile: <a href="https://github.com/mnavaya" target="_blank" rel="noopener">github.com/mnavaya</a>.</p>
+          <div class="project-list">
 
-        <h2>Contact</h2>
-        <p>
-            <a href="https://linkedin.com/in/morgan-navaya" target="_blank">LinkedIn</a> | 
-            <a href="https://github.com/mnavaya" target="_blank">GitHub</a> | 
-            navayamorgan754@gmail.com
-        </p>
+            <article class="project" id="pneumonia" data-areas="healthcare deep-learning">
+              <div class="project-top"><h4>Pneumonia detection: ResNet-18 vs a plain CNN</h4><span class="area-tag">Deep learning</span></div>
+              <p class="hook">ResNet-18 was more accurate and raised fewer false alarms. It also missed more real cases.</p>
+              <p class="summary">A comparison of ResNet-18 and a plain CNN with PyTorch and transfer learning. ResNet-18 reached 86.22% accuracy versus 81.89% for the plain CNN, and it cut false alarms by 32 (112 to 80). Missed cases were 6 for ResNet-18 versus 1 for the plain CNN, so the ResNet missed more pneumonia. Training took about 11× as long.</p>
+              <p class="flow-label">How it works</p>
+              <ol class="flow">
+                <li><b>Train a plain CNN</b>The baseline</li>
+                <li><b>Train ResNet-18</b>Transfer learning in PyTorch</li>
+                <li><b>Compare errors</b>Accuracy, false alarms, misses</li>
+                <li><b>Count the cost</b>About 11× the training time</li>
+              </ol>
+              <ul class="metrics"><li>86.22% vs 81.89% accuracy</li><li>32 fewer false alarms (112 to 80)</li><li>Missed cases 6 vs 1</li></ul>
+              <p class="tools"><b>Tools:</b> PyTorch, transfer learning</p>
+              <p class="note">Higher accuracy and fewer false alarms came with more missed cases and a much longer training run.</p>
+              <details>
+                <summary>What I did</summary>
+                <ul>
+                  <li>Trained a plain CNN and a ResNet-18 with transfer learning in PyTorch.</li>
+                  <li>Compared accuracy, false alarms, missed cases, and training time.</li>
+                  <li>Reported the trade-off in the open: 32 fewer false alarms, but more missed pneumonia (6 vs 1) and about 11× the training time.</li>
+                </ul>
+              </details>
+              <div class="links">
+                <a href="https://github.com/mnavaya/portfolio/tree/main/pneumonia-resnet-vs-cnn" target="_blank" rel="noopener">View the project folder</a>
+              </div>
+            </article>
+
+            <article class="project" id="bike-share" data-areas="deep-learning">
+              <div class="project-top"><h4>Bike-share demand with RNN, LSTM, and GRU</h4><span class="area-tag">Deep learning</span></div>
+              <p class="hook">A GRU forecast beat a naive rule, with 36% less error.</p>
+              <p class="summary">Sequence models for bike-share demand. The GRU reached 88.6% versus 82.2% for a naive rule, which is 36% less error.</p>
+              <p class="flow-label">How it works</p>
+              <ol class="flow">
+                <li><b>Set a naive rule</b>The no-learning baseline</li>
+                <li><b>Train sequence models</b>RNN, LSTM, and GRU</li>
+                <li><b>Compare error</b>GRU at 88.6% vs 82.2%</li>
+              </ol>
+              <ul class="metrics"><li>GRU 88.6%</li><li>Naive rule 82.2%</li><li>36% less error</li></ul>
+              <p class="tools"><b>Tools:</b> PyTorch and Keras sequence models</p>
+              <details>
+                <summary>What I did</summary>
+                <ul>
+                  <li>Trained RNN, LSTM, and GRU sequence models in PyTorch and Keras.</li>
+                  <li>Compared them with a naive rule on bike-share demand.</li>
+                  <li>The GRU reached 88.6% versus 82.2%, with 36% less error.</li>
+                </ul>
+              </details>
+              <div class="links">
+                <a href="https://github.com/mnavaya/portfolio/tree/main/sequence-models-rnn-lstm-gru" target="_blank" rel="noopener">View the project folder</a>
+              </div>
+            </article>
+
+            <article class="project" id="chicago" data-areas="deep-learning">
+              <div class="project-top"><h4>Chicago ride-hail forecasting</h4><span class="area-tag">Deep learning</span></div>
+              <p class="hook">A GRU forecast cut daily ride-hail error by 29% against a naive rule.</p>
+              <p class="summary">A forecast on about 253 million trips from January 2024 to September 2026, plus weather and holidays. GRU reached 96.1%, LSTM 95.8%, SimpleRNN 94.6%, and a naive rule 94.5%. The GRU’s error was 29% lower: MAE of 9,636 versus 13,652 trips per day.</p>
+              <p class="flow-label">How it works</p>
+              <ol class="flow">
+                <li><b>Assemble the series</b>About 253 million trips, weather, holidays</li>
+                <li><b>Train three models</b>SimpleRNN, LSTM, and GRU</li>
+                <li><b>Hold out a naive rule</b>94.5% for comparison</li>
+                <li><b>Read the error</b>MAE in trips per day</li>
+              </ol>
+              <ul class="metrics"><li>GRU 96.1%</li><li>29% less error</li><li>MAE 9,636 vs 13,652 trips/day</li></ul>
+              <p class="tools"><b>Tools:</b> GRU, LSTM, and SimpleRNN sequence models</p>
+              <details>
+                <summary>What I did</summary>
+                <ul>
+                  <li>Built the forecast on about 253 million trips from January 2024 to September 2026, with weather and holidays.</li>
+                  <li>Compared GRU (96.1%), LSTM (95.8%), SimpleRNN (94.6%), and a naive rule (94.5%).</li>
+                  <li>Measured a 29% error reduction for the GRU: MAE of 9,636 versus 13,652 trips per day.</li>
+                </ul>
+              </details>
+              <div class="links">
+                <a href="https://github.com/mnavaya/portfolio/tree/main/chicago-ridehail-forecasting" target="_blank" rel="noopener">View the project folder</a>
+              </div>
+            </article>
+
+            <article class="project" id="bill-briefs" data-areas="deep-learning">
+              <div class="project-top"><h4>Bill Briefs: legislative summaries with DistilBART</h4><span class="area-tag">Deep learning</span></div>
+              <p class="hook">DistilBART briefs scored ROUGE-L 20.5, against 10.0 for the baseline.</p>
+              <p class="summary">Legislative bill summarization with DistilBART. Average ROUGE-L was 20.5 versus 10.0 for the baseline.</p>
+              <p class="flow-label">How it works</p>
+              <ol class="flow">
+                <li><b>Take the bill</b>Long legislative text</li>
+                <li><b>Summarize</b>DistilBART</li>
+                <li><b>Score it</b>ROUGE-L against a baseline</li>
+              </ol>
+              <ul class="metrics"><li>ROUGE-L 20.5</li><li>Baseline 10.0</li></ul>
+              <p class="tools"><b>Tools:</b> Hugging Face Transformers</p>
+              <details>
+                <summary>What I did</summary>
+                <ul>
+                  <li>Summarized legislative bills with DistilBART from Hugging Face Transformers.</li>
+                  <li>Scored the briefs against a baseline.</li>
+                  <li>ROUGE-L was 20.5 versus 10.0.</li>
+                </ul>
+              </details>
+              <div class="links">
+                <a href="https://github.com/mnavaya/portfolio/tree/main/bill-briefs-distilbart" target="_blank" rel="noopener">View the project folder</a>
+              </div>
+            </article>
+
+            <article class="project" id="multi-agent" data-areas="deep-learning">
+              <div class="project-top"><h4>Multi-agent research assistant with Agno</h4><span class="area-tag">Deep learning</span></div>
+              <p class="hook">Every citation checked out, and every tool call succeeded.</p>
+              <p class="summary">A multi-agent research assistant built with Agno. On the reported run, 7 of 7 citations were verified and there were 0 failed tool calls.</p>
+              <p class="flow-label">How it works</p>
+              <ol class="flow">
+                <li><b>Ask the team</b>A research question</li>
+                <li><b>Gather sources</b>Agent tool calls</li>
+                <li><b>Check the brief</b>Citations traced, failures counted</li>
+              </ol>
+              <ul class="metrics"><li>7/7 citations verified</li><li>0 failed tool calls</li></ul>
+              <p class="tools"><b>Tools:</b> Agno</p>
+              <details>
+                <summary>What I did</summary>
+                <ul>
+                  <li>Built a multi-agent research assistant with Agno.</li>
+                  <li>Checked citations and tool calls on the test run.</li>
+                  <li>7 of 7 citations verified, and 0 failed tool calls.</li>
+                </ul>
+              </details>
+              <div class="links">
+                <a href="https://github.com/mnavaya/portfolio/tree/main/multi-agent-agno" target="_blank" rel="noopener">View the project folder</a>
+              </div>
+            </article>
+
+            <article class="project" id="rag" data-areas="deep-learning">
+              <div class="project-top"><h4>RAG from scratch</h4><span class="area-tag">Deep learning</span></div>
+              <p class="hook">Retrieval lifted fully correct answers from 23% to 73%.</p>
+              <p class="summary">A retrieval-augmented generation system built from scratch. Hit@5 was 1.00 and MRR was 0.84. Fully correct answers were 73% with RAG versus 23% without it.</p>
+              <p class="flow-label">How it works</p>
+              <ol class="flow">
+                <li><b>Retrieve</b>Passages ranked for the question</li>
+                <li><b>Answer both ways</b>With retrieval, and without it</li>
+                <li><b>Score both</b>Hit@5, MRR, and correctness</li>
+              </ol>
+              <ul class="metrics"><li>Hit@5 1.00</li><li>MRR 0.84</li><li>73% vs 23% fully correct</li></ul>
+              <p class="tools"><b>Tools:</b> Retrieval-augmented generation, built from scratch</p>
+              <details>
+                <summary>What I did</summary>
+                <ul>
+                  <li>Built retrieval and answering from scratch, without a framework doing the retrieval.</li>
+                  <li>Measured Hit@5 of 1.00 and MRR of 0.84.</li>
+                  <li>Compared answers: 73% fully correct with RAG versus 23% without it.</li>
+                </ul>
+              </details>
+              <div class="links">
+                <a href="https://github.com/mnavaya/portfolio/tree/main/rag-from-scratch" target="_blank" rel="noopener">View the project folder</a>
+              </div>
+            </article>
+
+          </div>
+        </div>
+        <p class="empty-filter" hidden>No projects in that area. Choose All to see the full set.</p>
+      </div>
+    </section>
+
+    <section id="learning" aria-labelledby="learning-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="learning-title">Experiential learning</h2>
+          <p>Selected Excelerate remote internships and masterclasses. Multiple Star Performer recognitions.</p>
+        </div>
+        <div class="learn-grid">
+          <article class="learn-card">
+            <div class="learn-top"><h3>ESG Benchmarking Internship</h3><span class="pill">Completed</span></div>
+            <p class="when">Jan – Feb 2026</p>
+            <p>Analyzed ESG disclosures of major Chinese companies, benchmarked against GRI and SASB, and proposed a sustainability framework.</p>
+            <ul class="tags"><li>Critical Thinking</li><li>Communication</li><li>Information Literacy</li></ul>
+          </article>
+          <article class="learn-card">
+            <div class="learn-top"><h3>Smart Automation &amp; Workflow AI</h3><span class="star">Star Performer</span></div>
+            <p class="when">Feb – Mar 2026</p>
+            <p>Designed and deployed smart workflows using AI and no-code tools to streamline operations and reduce manual tasks.</p>
+            <ul class="tags"><li>Critical Thinking</li><li>Creative Thinking</li><li>Initiative</li></ul>
+          </article>
+          <article class="learn-card">
+            <div class="learn-top"><h3>Customer Support Insights &amp; Reporting</h3><span class="star">Star Performer</span></div>
+            <p class="when">Jan – Feb 2026</p>
+            <p>Used Freshdesk project data to enhance customer service operations through insights and reporting.</p>
+            <ul class="tags"><li>Critical Thinking</li><li>Communication</li><li>Information Literacy</li></ul>
+          </article>
+          <article class="learn-card">
+            <div class="learn-top"><h3>Data Visualization Trainee</h3><span class="pill">Completed</span></div>
+            <p class="when">Feb – Mar 2026</p>
+            <p>Explored real opportunity datasets, identified trends, and created dashboards for data-driven decisions.</p>
+            <ul class="tags"><li>Collaboration</li><li>Technology Literacy</li><li>Communication</li></ul>
+          </article>
+          <article class="learn-card">
+            <div class="learn-top"><h3>Data Visualization Associate</h3><span class="pill">Completed</span></div>
+            <p class="when">Nov – Dec 2025</p>
+            <p>Analyzed learner and opportunity datasets to uncover trends and generate actionable business insights.</p>
+            <ul class="tags"><li>Communication</li><li>Collaboration</li><li>Information Literacy</li></ul>
+          </article>
+          <article class="learn-card">
+            <div class="learn-top"><h3>Project Management Associate</h3><span class="star">Star Performer</span></div>
+            <p class="when">Sep – Oct 2025</p>
+            <p>Solved a real organizational challenge through root-cause analysis and implementation strategies.</p>
+            <ul class="tags"><li>Communication</li><li>Collaboration</li><li>Initiative</li></ul>
+          </article>
+          <article class="learn-card">
+            <div class="learn-top"><h3>Global Learning Innovation Associate</h3><span class="pill">Completed</span></div>
+            <p class="when">Nov – Dec 2025</p>
+            <p>Designed learner success frameworks: personas, journey maps, and scalable support systems.</p>
+            <ul class="tags"><li>Communication</li><li>Leadership</li><li>Critical Thinking</li></ul>
+          </article>
+          <article class="learn-card">
+            <div class="learn-top"><h3>Agile Project Planning Masterclass</h3><span class="pill">Completed</span></div>
+            <p class="when">Nov – Dec 2025</p>
+            <p>Led agile planning using Jira and Trello, turning plans into timely, transparent delivery.</p>
+            <ul class="tags"><li>Critical Thinking</li><li>Collaboration</li><li>Flexibility</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" aria-labelledby="skills-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="skills-title">Skills</h2>
+          <p>The tools behind the projects above.</p>
+        </div>
+        <div class="skill-grid">
+          <article class="skill">
+            <h3>Python and modeling</h3>
+            <p>Cleaning, exploration, and predictive models with results a reader can interpret.</p>
+            <ul class="tags flat"><li>Pandas</li><li>Scikit-learn</li><li>Altair</li><li>Random forest</li><li>Regression</li><li>Clustering</li><li>Bootstrap</li></ul>
+          </article>
+          <article class="skill">
+            <h3>Data visualization</h3>
+            <p>Dashboards and charts that surface the decision without burying the audience.</p>
+            <ul class="tags flat"><li>Power BI</li><li>DAX</li><li>Excel</li><li>Altair</li><li>Dashboard design</li></ul>
+          </article>
+          <article class="skill">
+            <h3>SQL and databases</h3>
+            <p>Querying, joining, aggregating, and extracting structured data for analysis.</p>
+            <ul class="tags flat"><li>SQL</li><li>Joins</li><li>Aggregation</li><li>Data extraction</li></ul>
+          </article>
+          <article class="skill">
+            <h3>Business and impact</h3>
+            <p>Findings turned into recommendations, donor reports, and operational decisions.</p>
+            <ul class="tags flat"><li>KPI design</li><li>M&amp;E</li><li>Storytelling</li><li>ERP systems</li><li>Sage Pastel</li><li>QuickBooks</li></ul>
+          </article>
+          <article class="skill">
+            <h3>Applied AI</h3>
+            <p>The deep learning and local-model work in this repo, plus the local LLM reporting in the supply-chain project.</p>
+            <ul class="tags flat"><li>PyTorch</li><li>Transfer learning</li><li>RNN, LSTM, GRU</li><li>Hugging Face Transformers</li><li>Local LLMs</li><li>RAG</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" aria-labelledby="education-title">
+      <div class="wrap">
+        <div class="section-head"><h2 id="education-title">Education</h2></div>
+        <div class="edu-grid">
+          <article class="edu-card">
+            <h3>Saint Louis University</h3>
+            <p>M.S. Analytics · St. Louis, Missouri</p>
+            <p class="gpa">GPA 4.0</p>
+            <span class="when">Expected May 2027</span>
+          </article>
+          <article class="edu-card">
+            <h3>University of Zimbabwe</h3>
+            <p>B.Acc. (Honors)</p>
+            <span class="when">June 2015</span>
+          </article>
+          <article class="edu-card wide">
+            <h3>Certifications</h3>
+            <ul class="cert-list">
+              <li>Project Management Essentials</li>
+              <li>Safeguarding in Aid</li>
+              <li>Nonprofit Fundraising</li>
+              <li>Social Impact Analysis</li>
+            </ul>
+            <p class="lang">Languages: English (Advanced) · Shona (Native)</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <div class="contact-panel">
+          <h2 id="contact-title">Get in touch</h2>
+          <p>I am open to analytics internships, healthcare or nonprofit data roles, and conversations about applying data to real-world impact.</p>
+          <a class="email" href="mailto:morgan.navaya@slu.edu">morgan.navaya@slu.edu</a>
+          <div class="contact-links">
+            <a class="btn" href="https://www.linkedin.com/in/morgan-navaya" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="btn" href="https://github.com/mnavaya" target="_blank" rel="noopener">GitHub</a>
+            <a class="btn" href="https://github.com/mnavaya/portfolio" target="_blank" rel="noopener">Portfolio repo</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Morgan Navaya · Built for impact, not just presentation</span>
+      <span><a href="https://github.com/mnavaya/portfolio" target="_blank" rel="noopener">Portfolio repo</a> · <a href="https://github.com/mnavaya" target="_blank" rel="noopener">GitHub</a></span>
     </div>
+  </footer>
+  <noscript><p class="noscript">The Ask about Morgan panel needs JavaScript. The rest of this page is readable without it.</p></noscript>
+  <script src="assets/js/site.js" defer></script>
+  <script src="assets/js/assistant-kb.js" defer></script>
+  <script src="assets/js/assistant.js" defer></script>
 </body>
 </html>

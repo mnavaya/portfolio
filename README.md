@@ -1,6 +1,6 @@
 # Applied Deep Learning Portfolio
 
-The portfolio site lives at [index.html](index.html) (GitHub Pages: https://mnavaya.github.io/portfolio/).
+**Website:** [https://mnavaya.github.io/portfolio/](https://mnavaya.github.io/portfolio/) ([index.html](index.html))
 
 **By [Morgan Navaya](https://github.com/mnavaya)**
 
