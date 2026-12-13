@@ -13,6 +13,9 @@ gradio
 
 # Sequence models (RNN, LSTM, GRU): uses torch, pandas, gradio
 
+# Chicago ride-hail forecasting
+holidays
+
 # Bill Briefs (DistilBART): pipeline("summarization") needs Transformers 4.x
 transformers>=4.41,<5
 sentencepiece
