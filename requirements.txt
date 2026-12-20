@@ -35,3 +35,9 @@ requests
 # RAG from scratch
 sentence-transformers
 pypdf
+
+# Clinic no-show risk (uses pandas, numpy, scikit-learn, matplotlib)
+scipy>=1.11
+joblib>=1.3
+streamlit>=1.28
+pytest>=7.0

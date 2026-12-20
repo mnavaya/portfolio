@@ -23,6 +23,9 @@ data/
 # ...except the small bundled bill set used by Bill Briefs
 !bill-briefs-distilbart/data/
 !bill-briefs-distilbart/data/bills.json
+# ...and the synthetic data the clinic no-show dashboard reads
+!clinic-noshow/data/
+!clinic-noshow/data/**
 
 # OS / editor
 .DS_Store

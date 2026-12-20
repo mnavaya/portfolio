@@ -16,6 +16,7 @@ Applied deep learning and AI projects from my MS Analytics studies at Saint Loui
 | [Bill Briefs: Summarizing U.S. Bills with DistilBART](bill-briefs-distilbart/) | Uses an off-the-shelf Transformer to turn long U.S. congressional bills into short briefs, and checks the briefs against the official summaries. | Hugging Face Transformers, DistilBART, ROUGE | DistilBART's average ROUGE-L was **20.5** vs **10.0** for the "first three sentences" baseline, about **2× higher**. |
 | [Multi-Agent AI System with Agno](multi-agent-agno/) | A team of AI agents: a Research Agent searches arXiv, a Context Agent searches Wikipedia and the web, and a coordinator combines their findings into one cited brief for a Chicago ride-hail analyst. | Agno, Google Gemini, arXiv, Wikipedia, DuckDuckGo, ipywidgets | Both test queries **passed all automatic checks**: 0 failed tool calls, and **7 of 7** cited URLs traced back to tool results. |
 | [RAG System Built From Scratch](rag-from-scratch/) | A study assistant that answers questions about carbohydrate digestion from an open textbook. Retrieval and prompting are written by hand, with no LangChain or LlamaIndex. | sentence-transformers (MiniLM), Qwen2.5-0.5B, pypdf, NumPy, Gradio | Retrieval **Hit@5 = 1.00**, **MRR = 0.84**. Fully correct answers: **73% with RAG vs 23% without**. |
+| [Clinic No-Show Risk, SMS Reminder Targeting, and Cautious Overbooking](clinic-noshow/) | Predicts which appointments at a synthetic four-clinician outpatient clinic in Harare will be missed, then uses those predictions to choose who gets an extra SMS reminder and how much careful overbooking is safe. All data is synthetic. | Python, pandas, scikit-learn, Matplotlib, Streamlit | Logistic regression reached ROC-AUC **0.670** on the held-out Oct-Dec 2025 appointments. The reminder rule flags about **60 messages/week** (precision **43.5%**, recall **59.8%**). Adding 1 extra booking per clinician-day raised utilization from **57.1%** to **60.3%** (expected), with **0** overflow days; that zero is guaranteed by how the synthetic data was built, and overflow starts at 3 extra bookings. |
 
 ## How to run
 
@@ -30,6 +31,7 @@ Notes:
 - All notebooks run on a **CPU**. The setup cells install any missing packages automatically.
 - The multi-agent project needs a free **Google Gemini API key** ([get one here](https://aistudio.google.com/apikey)). Add it in Colab Secrets as `GOOGLE_API_KEY`. No key is stored in the notebook.
 - Each project folder has its own short README with more detail.
+- The clinic no-show project is a set of Python scripts rather than a single notebook. Run its scripts in order as its README describes, then run the tests. Its Streamlit dashboard runs locally with `streamlit run src/app.py`.
 
 ## Contact
 

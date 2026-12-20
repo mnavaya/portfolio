@@ -1,0 +1,26 @@
+{
+  "model_used": "logistic_regression",
+  "n_test": 5707,
+  "n_clinic_days": 76,
+  "clinic_weeks": 12.666666666666666,
+  "unreminded_appointments": 1829,
+  "unreminded_no_shows": 550,
+  "recommended_rule": "Send a targeted SMS if predicted no-show probability >= 0.30 and no SMS has been sent yet",
+  "recommended": {
+    "rule": "A_unreminded_only",
+    "threshold": 0.3,
+    "eligible_pool": 1829,
+    "reminders_sent": 756,
+    "reminders_per_week": 59.684210526315795,
+    "reminders_per_clinic_day": 9.947368421052632,
+    "pct_of_appointments_flagged": 0.13246889784475205,
+    "precision": 0.4351851851851852,
+    "mean_predicted_flagged": 0.42341129834622204,
+    "no_shows_caught": 329,
+    "recall_denominator_no_shows": 550,
+    "recall": 0.5981818181818181,
+    "lift_vs_pool_rate": 1.4471885521885521,
+    "recommended": true
+  },
+  "note": "Targeting analysis only; not a causal estimate of reminders prevented."
+}
