@@ -104,7 +104,7 @@ window.MORGAN_KB = {
       id: "projects",
       phrases: ["Which projects should I look at?", "your projects", "show me the projects", "what projects", "which projects", "list of projects", "case studies"],
       terms: [],
-      answer: "<p>The analytics projects are an emergency-department staffing dashboard (382 Synthea encounters), TechStream customer analytics (1,000 SaaS records), a local supply-chain risk system, ESG benchmarking of five Chinese companies, a holiday revenue model for TechGadget Online, a clinic EMR app, a claims-denial agent, and youth economic-empowerment dashboards.</p><p>Applied deep learning, in <a href=\"https://github.com/mnavaya/portfolio\" target=\"_blank\" rel=\"noopener\">github.com/mnavaya/portfolio</a>, covers pneumonia detection, bike-share and Chicago ride-hail forecasting, Bill Briefs, a multi-agent assistant, and RAG from scratch.</p>",
+      answer: "<p>The analytics projects are an emergency-department staffing dashboard (382 Synthea encounters), TechStream customer analytics (1,000 SaaS records), a local supply-chain risk system, ESG benchmarking of five Chinese companies, a holiday revenue model for TechGadget Online, a clinic EMR app, a claims-denial agent, and youth economic-empowerment dashboards.</p><p>Applied deep learning, in <a href=\"https://github.com/mnavaya/portfolio\" target=\"_blank\" rel=\"noopener\">github.com/mnavaya/portfolio</a>, covers pneumonia detection, bike-share and Chicago ride-hail forecasting, Bill Briefs, a multi-agent assistant, RAG from scratch, and a clinic no-show risk project on synthetic Harare clinic data.</p>",
       next: ["Tell me about the deep learning projects", "Tell me about TechStream", "Tell me about the emergency department dashboard"]
     },
     {
@@ -164,10 +164,17 @@ window.MORGAN_KB = {
       next: ["Tell me about Alliance Development Africa Trust", "What is Morgan interested in?"]
     },
     {
+      id: "clinicnoshow",
+      phrases: ["clinic no-show", "no show", "no-show", "no shows", "appointment reminders", "sms reminder", "overbooking", "harare clinic", "Tell me about the clinic no-show project"],
+      terms: ["noshow", "overbooking"],
+      answer: "<p>The clinic no-show project predicts which appointments at a synthetic four-clinician outpatient clinic in Harare will be missed, then uses the scores to pick who gets an extra SMS reminder and how much careful overbooking is safe. Logistic regression reached ROC-AUC 0.670 on the held-out October to December 2025 appointments.</p><p>The reminder rule sends about 60 messages a week, with 43.5% precision and 59.8% recall. One extra booking per clinician-day raised utilization from 57.1% to 60.3% with no overflow days, but that zero follows from how the synthetic data was built; overflow starts at three extra bookings.</p><p>Folder: <a href=\"https://github.com/mnavaya/portfolio/tree/main/clinic-noshow\" target=\"_blank\" rel=\"noopener\">clinic-noshow</a>.</p>",
+      next: ["Tell me about the emergency department dashboard", "Which projects should I look at?"]
+    },
+    {
       id: "deeplearning",
       phrases: ["deep learning", "applied deep learning", "neural net", "neural network", "Tell me about the deep learning projects"],
       terms: [],
-      answer: "<p>Applied deep learning is six projects in <a href=\"https://github.com/mnavaya/portfolio\" target=\"_blank\" rel=\"noopener\">github.com/mnavaya/portfolio</a>: pneumonia detection with ResNet-18, bike-share demand with RNN, LSTM, and GRU, Chicago ride-hail forecasting, Bill Briefs with DistilBART, a multi-agent research assistant with Agno, and RAG from scratch.</p><p>Each card on this page links to its folder. My GitHub profile is <a href=\"https://github.com/mnavaya\" target=\"_blank\" rel=\"noopener\">github.com/mnavaya</a>.</p>",
+      answer: "<p>Applied deep learning is seven projects in <a href=\"https://github.com/mnavaya/portfolio\" target=\"_blank\" rel=\"noopener\">github.com/mnavaya/portfolio</a>: pneumonia detection with ResNet-18, bike-share demand with RNN, LSTM, and GRU, Chicago ride-hail forecasting, Bill Briefs with DistilBART, a multi-agent research assistant with Agno, RAG from scratch, and a clinic no-show risk project on synthetic Harare clinic data.</p><p>Each card on this page links to its folder. My GitHub profile is <a href=\"https://github.com/mnavaya\" target=\"_blank\" rel=\"noopener\">github.com/mnavaya</a>.</p>",
       next: ["Tell me about the pneumonia detection project", "What were the RAG results?", "Tell me about the Chicago ride-hail forecast"]
     },
     {

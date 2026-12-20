@@ -327,7 +327,7 @@
 
         <div class="project-group">
           <h3 class="group-label">Applied deep learning</h3>
-          <p class="group-intro">Six studies in <a href="https://github.com/mnavaya/portfolio" target="_blank" rel="noopener">github.com/mnavaya/portfolio</a>. Each card links to its folder. Profile: <a href="https://github.com/mnavaya" target="_blank" rel="noopener">github.com/mnavaya</a>.</p>
+          <p class="group-intro">Seven studies in <a href="https://github.com/mnavaya/portfolio" target="_blank" rel="noopener">github.com/mnavaya/portfolio</a>. Each card links to its folder. Profile: <a href="https://github.com/mnavaya" target="_blank" rel="noopener">github.com/mnavaya</a>.</p>
           <div class="project-list">
 
             <article class="project" id="pneumonia" data-areas="healthcare deep-learning">
@@ -480,6 +480,35 @@
               </details>
               <div class="links">
                 <a href="https://github.com/mnavaya/portfolio/tree/main/rag-from-scratch" target="_blank" rel="noopener">View the project folder</a>
+              </div>
+            </article>
+
+            <article class="project" id="clinic-noshow" data-areas="healthcare deep-learning">
+              <div class="project-top"><h4>Clinic no-show risk and reminder targeting</h4><span class="area-tag">Deep learning</span></div>
+              <p class="hook">A no-show model points extra SMS reminders at the appointments most likely to be missed.</p>
+              <p class="summary">Logistic regression on 23,565 synthetic appointments at a four-clinician outpatient clinic in Harare. On the held-out October to December 2025 appointments it reached ROC-AUC 0.670. Reminding appointments with predicted risk of 0.30 or more that had no SMS yet means about 60 messages a week, and 43.5% of them were no-shows. All data is synthetic.</p>
+              <p class="flow-label">How it works</p>
+              <ol class="flow">
+                <li><b>Generate the clinic</b>Synthetic 2025 appointments and capacity</li>
+                <li><b>Score no-show risk</b>Logistic regression, time-based split</li>
+                <li><b>Target reminders</b>Extra SMS where risk is 0.30 or more</li>
+                <li><b>Test overbooking</b>One extra booking per clinician-day</li>
+              </ol>
+              <ul class="metrics"><li>ROC-AUC 0.670</li><li>About 60 reminders a week</li><li>43.5% precision, 59.8% recall</li></ul>
+              <p class="tools"><b>Tools:</b> Python, pandas, scikit-learn, Matplotlib, Streamlit</p>
+              <p class="note">Adding one extra booking per clinician-day raised utilization from 57.1% to 60.3% with no overflow days, but that zero follows from how the synthetic data was built. Overflow starts at three extra bookings.</p>
+              <details>
+                <summary>What I did</summary>
+                <ul>
+                  <li>Built a synthetic Harare clinic dataset and a time-based train/test split.</li>
+                  <li>Trained and calibrated logistic regression and gradient boosting models, and compared booked, expected, and observed utilization.</li>
+                  <li>Ran an error analysis and compared SMS reminder rules by messages per week, precision, and recall.</li>
+                  <li>Simulated capped overbooking and checked where overflow starts.</li>
+                </ul>
+              </details>
+              <div class="links">
+                <a href="https://github.com/mnavaya/portfolio/tree/main/clinic-noshow" target="_blank" rel="noopener">View the project folder</a>
+                <a href="https://github.com/mnavaya/portfolio/blob/main/clinic-noshow/reports/reminder_policy.png" target="_blank" rel="noopener">Reminder policy chart</a>
               </div>
             </article>
 

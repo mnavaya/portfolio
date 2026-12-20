@@ -1,0 +1,15 @@
+{
+  "n_appointments": 23565,
+  "n_patients": 5064,
+  "n_clinicians": 4,
+  "date_start": "2025-01-02",
+  "date_end": "2025-12-31",
+  "no_show_rate": 0.23259070655633354,
+  "mean_p_true": 0.23634319792415806,
+  "sms_reminder_rate": 0.6709951198811798,
+  "paths": {
+    "appointments": "data/raw/synthetic_appointments.csv",
+    "capacity": "data/raw/daily_capacity.csv",
+    "dgp_truth": "data/raw/synthetic_dgp_truth.csv"
+  }
+}
