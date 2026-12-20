@@ -1,13 +1,13 @@
 /* Pre-written answers about Morgan Navaya. Facts come from the portfolio only. */
 window.MORGAN_KB = {
-  greeting: "Hi. These answers were written in advance by Morgan. Ask about experience, education, projects, skills, or how to get in touch.",
+  greeting: "Hi. These answers were written in advance by Morgan. Ask about experience, education, projects, skills, work authorization, or how to get in touch.",
   starters: [
     "Who is Morgan Navaya?",
-    "What experience does Morgan have?",
+    "Is Morgan authorized to work in the U.S.?",
     "Which projects should I look at?",
     "How can I contact Morgan?"
   ],
-  fallback: "<p>I don't have a prepared answer for that. These replies were written in advance by Morgan, and they cover background, experience, projects, and skills.</p><p>For work authorization, visa status, salary, or anything else, email <a href=\"mailto:morgan.navaya@slu.edu\">morgan.navaya@slu.edu</a>, message <a href=\"https://www.linkedin.com/in/morgan-navaya\" target=\"_blank\" rel=\"noopener\">LinkedIn</a>, or use the <a href=\"#contact\">contact section</a>.</p>",
+  fallback: "<p>I don't have a prepared answer for that. These replies were written in advance by Morgan, and they cover background, experience, projects, skills, and work authorization.</p><p>For salary, or anything else not covered here, email <a href=\"mailto:morgan.navaya@slu.edu\">morgan.navaya@slu.edu</a>, message <a href=\"https://www.linkedin.com/in/morgan-navaya\" target=\"_blank\" rel=\"noopener\">LinkedIn</a>, or use the <a href=\"#contact\">contact section</a>.</p>",
   entries: [
     {
       id: "who",
@@ -232,6 +232,20 @@ window.MORGAN_KB = {
       terms: ["interests"],
       answer: "<p>I am especially interested in healthcare analytics, supply-chain risk, and nonprofit impact measurement, and in work where data changes a real outcome.</p><p>That shows up in the emergency-department dashboard, the Bluffhill EMR app, the claims-denial agent, the supply-chain risk system, the youth loan-fund reporting, and the pneumonia-detection study.</p>",
       next: ["What is Morgan open to?", "Tell me about the supply chain project"]
+    },
+    {
+      id: "workauth",
+      phrases: [
+        "Is Morgan authorized to work in the U.S.?",
+        "authorized to work", "authorised to work", "work authorization", "work authorisation",
+        "work permit", "can you work in the us", "can you work in the u s",
+        "can you work in the united states", "can morgan work in the united states",
+        "work in the united states", "eligible to work", "f-1", "f1", "stem opt",
+        "visa", "visas", "sponsorship", "sponsor", "sponsors", "sponsored", "without sponsorship", "h1b"
+      ],
+      terms: ["opt", "visa", "f1", "sponsorship"],
+      answer: "<p>I'm on an F-1 visa and eligible for OPT plus the STEM OPT extension, so up to 3 years of work authorization without sponsorship.</p><p>Recruiters can email <a href=\"mailto:morgan.navaya@slu.edu\">morgan.navaya@slu.edu</a> or message me on <a href=\"https://www.linkedin.com/in/morgan-navaya\" target=\"_blank\" rel=\"noopener\">LinkedIn</a> with questions.</p>",
+      next: ["How can I contact Morgan?", "What is Morgan open to?"]
     },
     {
       id: "roles",
